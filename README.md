@@ -12,7 +12,7 @@ Looking for a 6-month end-of-studies (PFE) internship in AIOps / AI Engineering 
 
 ## Core Stack
 
-`Python` `LangGraph` `MCP` `Mistral AI` `RAG` `ChromaDB` `RAGAS` `Kubernetes` `Docker` `Helm` `Terraform` `Argo CD` `GitHub Actions` `Prometheus` `Alertmanager` `Grafana` `Loki` `Chaos Mesh` `Scikit-learn` `PyTorch` `FastAPI` `Open5GS` `Linux`
+`Python` `LangGraph` `MCP` `Mistral AI` `RAG` `ChromaDB` `RAGAS` `Kubernetes` `Docker` `Helm` `Terraform` `Argo CD` `Argo Rollouts` `GitHub Actions` `Prometheus` `Alertmanager` `Grafana` `Loki` `Chaos Mesh` `Scikit-learn` `PyTorch` `FastAPI` `Open5GS` `Linux`
 
 ## Experience
 
@@ -22,7 +22,7 @@ Looking for a 6-month end-of-studies (PFE) internship in AIOps / AI Engineering 
 ## Selected Projects
 
 - **NOC Copilot - AIOps on a cloud-native 5G core** - Anomaly detection (Isolation Forest, LSTM autoencoder) evaluated against a z-score baseline on labelled faults injected with Chaos Mesh and netem. A LangGraph agent then performs root-cause diagnosis using MCP tools (metrics, Kubernetes events) and runbooks served through NeuralRAG; remediation (restart, scaling) only after human approval. Runs on Open5GS and UERANSIM over k3s, monitored with Prometheus. *Code release in progress.*
-- **Self-Healing GitOps Platform** - Terraform-provisioned Kubernetes cluster, Argo CD and Helm deployment, availability and latency SLOs with error-budget tracking, automated rollback on SLO alerts, disaster recovery with Velero (RTO / RPO measured). *Code release in progress.*
+- [Self-Healing GitOps Platform](https://github.com/Rihemfathallah/gitops-self-healing-platform) - Terraform-provisioned Kubernetes cluster; NeuralRAG deployed from Git only with Argo CD (app of apps) and Helm. Availability (99.5 %) and latency (p95 ≤ 30 s) SLOs with multi-window burn-rate alerts, met under a 30-minute k6 load test. Prometheus-driven Argo Rollouts canary: **10/10 faulty releases rolled back automatically**, back to the healthy version 11 s (median) after detection. **3/3 Chaos Mesh incidents detected** by alerts; postmortems and architecture decision records. Every number in its README is produced by a script.
 - [NeuralRAG](https://github.com/Rihemfathallah/NeuralRag) - Private-document RAG service with a local LLM, used as the workload and runbook engine of the two projects above: hybrid retrieval, ChromaDB, FastAPI. Shipped with Docker Compose, NGINX/HTTPS, Kubernetes manifests with HPA, GitHub Actions CI and a Prometheus / Loki / Grafana observability stack.
 - [UrbanMind](https://github.com/Rihemfathallah/urban-mind) - Agent work from the Talan SummerCamp urban digital-twin project. Team repository: [Khatatli UrbanTwin](https://github.com/inesCherif/Khatatli_UrbanTwin).
 - **Topological Alert Correlation with GNNs** - Correlation of security alerts over the network topology using graph neural networks (PyTorch Geometric).
