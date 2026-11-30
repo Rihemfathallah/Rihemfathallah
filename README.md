@@ -1,5 +1,4 @@
-<h1 align="center">Rihem Fathallah</h1> <h3 align="center">Telecom Engineering Student · AIOps</h3> <p align="center"> AIOps · LLM Agents · Kubernetes & GitOps · Observability · 5G Networks </p> <p align="center"> <a href="https://www.linkedin.com/in/rihem-fathallah-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a> <a href="mailto:rihem.fathallahengineer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a></p>
-
+<h1 align="center">Rihem Fathallah</h1> <h3 align="center">Telecom Engineering Student · AIOps</h3> <p align="center"> AIOps · LLM Agents · Kubernetes & GitOps · Observability · 5G Networks </p> <p align="center"> <a href="https://www.linkedin.com/in/rihem-fathallah-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a> <a href="https://rihem-fathallah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-16264A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="mailto:rihem.fathallahengineer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a></p>
 ## About
 
 Final-year Telecommunications Engineering student at ENET'Com Sfax, focused on AIOps: using ML and LLM agents to run infrastructure.
@@ -40,7 +39,7 @@ Looking for a 6-month end-of-studies (PFE) internship in AIOps / AI Engineering 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rihem-fathallah-) · [GitHub](https://github.com/Rihemfathallah) · [Email](mailto:rihem.fathallahengineer@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rihem-fathallah-) · [Portfolio](https://rihem-fathallah.vercel.app) · [GitHub](https://github.com/Rihemfathallah) · [Email](mailto:rihem.fathallahengineer@gmail.com)
 <!--
 **Rihemfathallah/Rihemfathallah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
